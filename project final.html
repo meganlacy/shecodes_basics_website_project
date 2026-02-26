@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Native American Beadwork 💠</title>
+    <style>
+      h1 {
+        text-align: center;
+        color: #86340a;
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        font-size: 40px;
+      }
+      h2 {
+        text-align: center;
+        color: #c36839;
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        font-size: 30px;
+      }
+       hr{
+        height: 1px;
+        background-color: #86340a;
+        border: none;
+    }
+      img {
+          display: block;
+          margin: 0 auto;
+          max-width: 80%;
+          border-radius: 5px;
+      }
+      body {
+        background: linear-gradient(44.8deg, rgba(255, 136, 102, 0.67) -53.1%, rgba(255, 221, 136, 0.28) 49%);
+        font-weight: 500;
+      }
+      p {
+          text-align: center;
+          line-height: 1.5;
+          font-size: 16px;
+          margin: 20px 0 10px;
+          font-family: Cerebi Verdana, Geneva, Tahoma, sans-serif;
+      }
+      ul {
+        list-style: none;
+        padding: 0;
+        text-align: center;
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        font-size: 17px;
+      }
+      li {
+        display: inline;
+        margin: 0 15px;
+      }
+      a {
+        text-decoration: none;
+      }
+      a:hover {
+        color: #7EB5A6;
+        transition: all 200ms ease-in-out;
+      }
+      .learn-more {
+        color: #86340a;
+      }
+      .artists {
+        color: #86340a;
+      }
+      .gallery {
+        color: #86340a;
+      }
+      .container {
+          max-width: 1000px;
+          margin: 0 auto;
+          padding: 60px;
+ }
+      button {
+          display: block;
+          margin: 20px auto;
+          background-color: #7EB5A6;
+          color: white;
+          font-size: 15px;
+          padding: 10px 20px;
+          border: none;
+          border-radius: 20px;
+          box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+          transition: all 200ms ease-in-out;
+          font-family: Cerebi Verdana, Geneva, Tahoma, sans-serif;
+      }
+      button:hover {
+          color: #86340a;
+          background-color: transparent;
+          border: 1px solid #86340a;
+          cursor: pointer;
+      }
+      .footer {
+          text-align: center;
+          font-family: Cerebi Verdana, Geneva, Tahoma, sans-serif;
+      }
+      span.built {
+    color: #c36839;
+}
+    </style>
+  </head>
+  <body>
+        <div class="container">
+      <h1>꧁ Native American Beadwork ꧂</h1>
+      <h2> <em>Traditional Beading History, Patterns & Styles</em></h2>
+      <br />
+      <img
+        src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/020/353/original/ENTERTAINMENT_140319867_AR_0_TMYSNFETXHDS.jpeg?1635851030"
+        alt="Native American beadwork"
+        width="400"
+      />
+      <br />
+      <p> 
+        One of the most common arts and crafts practiced by multiple Native
+        American tribes included the decorative use of beads of various types.
+        Generations before Europeans landed on the shores of the new world,
+        Native American beadwork used primarily stone, shell, quills, and bone
+        carved patiently with non-metal tools. As the decades went by and new
+        materials like metal and glass were introduced by the new people
+        arriving on the shores, the beadwork patterns used on clothing, jewelry,
+        and decorations became much more intricate and stylized. Many people now
+        enjoy Native American beading designs mixed into their fashion sense or
+        displayed on decorator items around their homes. While the beading
+        techniques and styles have changed quite a lot over the centuries,
+        Native American beaded patterns remain an important part of this
+        decorative artwork.
+        <br />
+        <ul>
+       <li>
+        <a href="https://www.powwows.com/native-american-beadwork-a-rich-history-of-cultural-techniques/"
+          target="_blank" class="learn-more">
+          ➳ Learn more about beadwork 
+          </a>
+      </li>
+      <li>
+        <a href="https://www.vogue.com/vogueworld/article/indigenous-beadwork-instagram-artists-jewelry-accessories" 
+        target="_blank" class="artists">
+         ➳ Read about modern beaders
+        </a>
+      </li>
+      <li>
+        <a href="https://www.vmfa.museum/collections/native-american-art/" 
+        target="_blank" class="gallery"> 
+       ➳ Check out this Native American artwork gallery
+      </a>
+      </li>
+    </ul>
+      </p>
+      <br />
+      <button class ="subscribe-button">
+          <strong>Click here to subscribe to our newsletter! 📄</strong> </button>
+      <br />
+      <br />
+      <hr />
+      <p class = "footer"> <span class ="built">This page was built by Megan Lacy</span>
+      </p>
+    </section>
+    <script>
+        function subscribe () {
+        let name = prompt("What is your name?");
+        let email = prompt("What is your email?");
+        if (name.length > 0 && email.length > 0) { 
+          alert ("Thank you " + name + " for subscribing to our newsletter! 😊"
+          );
+        } else {
+  alert("Please enter your name and email");
+}
+      }
+
+        let subscribeButton = document.querySelector (".subscribe-button");
+        subscribeButton.addEventListener("click", subscribe);
+    </script>
+          </div>
+  </body>
+</html>
